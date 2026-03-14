@@ -1,9 +1,10 @@
 import Link from 'next/link'
 import { Button } from '@/components/ui/Button'
 import { Card, CardBody } from '@/components/layout/Card'
+import { Badge } from '@/components/ui/Badge'
 import { PageSection } from '@/components/layout/PageSection'
 import { Grid } from '@/components/layout/Grid'
-import { Sparkles, Calendar, Heart } from 'lucide-react'
+import { Sparkles, Calendar, Heart, Mic } from 'lucide-react'
 
 export default function Home() {
   return (
@@ -33,6 +34,34 @@ export default function Home() {
         </div>
 
         {/* Example Apps */}
+        {/* Featured Idea */}
+        <div className="mb-10">
+          <Link href="/voice-crm-automation">
+            <Card variant="glow-teal" hover>
+              <CardBody>
+                <div className="flex items-start gap-6">
+                  <div className="hidden md:flex items-center justify-center w-16 h-16 rounded-2xl bg-primary-500/20 text-primary-400 flex-shrink-0">
+                    <Mic className="h-8 w-8" />
+                  </div>
+                  <div className="flex-1">
+                    <div className="flex items-center gap-2 mb-2">
+                      <span className="text-overline text-primary-400">IDEABROWSER</span>
+                      <Badge variant="success" size="sm">$5M ARR</Badge>
+                    </div>
+                    <h3 className="text-h4 text-neutral-100 mb-2">
+                      Voice-to-CRM: Sales Call Automation
+                    </h3>
+                    <p className="text-body-sm text-neutral-400">
+                      Turn sales calls into automated CRM data entry. Explore the validation
+                      roadmap, revenue model, tech stack, and key risks.
+                    </p>
+                  </div>
+                </div>
+              </CardBody>
+            </Card>
+          </Link>
+        </div>
+
         <Grid cols={3} gap={6}>
           <Link href="/interview-maniac">
             <Card variant="glow-teal" hover className="h-full">
