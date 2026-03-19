@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/Button'
 import { Card, CardBody } from '@/components/layout/Card'
 import { PageSection } from '@/components/layout/PageSection'
 import { Grid } from '@/components/layout/Grid'
-import { Sparkles, Calendar, Heart } from 'lucide-react'
+import { Sparkles, Calendar, Heart, Lightbulb } from 'lucide-react'
 
 export default function Home() {
   return (
@@ -77,6 +77,20 @@ export default function Home() {
                 <h3 className="text-h4 text-neutral-100 mb-2">Faith Maniac</h3>
                 <p className="text-body-sm text-neutral-400">
                   Reflect and journal with morning, evening, and gratitude prompts.
+                </p>
+              </CardBody>
+            </Card>
+          </Link>
+
+          <Link href="/ideabrowser">
+            <Card variant="glow-teal" hover className="h-full">
+              <CardBody className="text-center">
+                <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-primary-500/20 text-primary-400 mb-4">
+                  <Lightbulb className="h-8 w-8" />
+                </div>
+                <h3 className="text-h4 text-neutral-100 mb-2">Ideabrowser</h3>
+                <p className="text-body-sm text-neutral-400">
+                  Browse, validate, and plan your next big idea with structured next steps.
                 </p>
               </CardBody>
             </Card>
