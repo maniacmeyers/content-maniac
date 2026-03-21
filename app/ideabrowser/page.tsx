@@ -46,6 +46,12 @@ const navItems = [
     badge: 3,
   },
   {
+    label: 'Calls',
+    href: '/ideabrowser/calls',
+    icon: <Phone className="h-5 w-5" />,
+    badge: 8,
+  },
+  {
     label: 'Validation',
     href: '/ideabrowser/validation',
     icon: <Target className="h-5 w-5" />,
